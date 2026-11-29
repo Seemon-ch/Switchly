@@ -27,8 +27,8 @@ public class Flag {
     @Column(name = "name")
     private String name;
 
-    public Flag() {
-
+    protected Flag() {
+        // for JPA
     }
 
     public Flag(UUID id, UUID organizationId, UUID projectId, String key, String name) {
