@@ -31,4 +31,10 @@ public class GlobalExceptionHandler {
     public ErrorResponse handleConflict(ConflictException e) {
         return ErrorResponse.of("CONFLICT", e.getMessage());
     }
+
+    @ExceptionHandler(UnauthorizedException.class)
+    @ResponseStatus(HttpStatus.UNAUTHORIZED)
+    public ErrorResponse handleUnauthorized(UnauthorizedException e) {
+        return ErrorResponse.of("UNAUTHORIZED", e.getMessage());
+    }
 }

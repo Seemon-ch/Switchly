@@ -8,3 +8,10 @@ spring:
   jpa:
     hibernate:
       ddl-auto: validate
+
+switchly:
+  jwt:
+    secret: h]G@BiqQ;Y]W),-*L.|UZ<s3?U,yEKJCrvLClH?z,=*
+    expiry-minutes: 60
+
+#    secret key not fixed,just for now used here
